@@ -1,0 +1,6 @@
+node_modules
+dist
+# Ham Gemini tabloları (200 MB+), yalnız bu bilgisayarda durur
+assets/raw
+__pycache__
+*.log
