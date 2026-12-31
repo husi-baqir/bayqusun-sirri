@@ -15,7 +15,7 @@ const known = (v: unknown): v is Lang => LANGS.some(l => l.id === v)
 function first(): Lang {
   try { const v = localStorage.getItem(KEY); if (known(v)) return v } catch { /* depolama kapalı */ }
   const nav = typeof navigator === 'undefined' ? 'tr' : (navigator.language ?? 'tr').slice(0, 2)
-  return known(nav) ? nav : typeof window === 'undefined' ? 'tr' : 'en'
+  return known(nav) ? nav : typeof window === 'undefined' ? 'tr' : 'az'
 }
 let lang: Lang = first()
 const listeners = new Set<() => void>()
