@@ -1,5 +1,7 @@
 # Bayquşun Sirri
 
+**Oyna:** https://husi-baqir.github.io/bayqusun-sirri/
+
 Baykuşun Sırrı · The Owl’s Secret: tarayıcıda oynanan 2D dedektif oyunu. Çalıştırmak için: `npm install`, `npm run dev`.
 
 ```
